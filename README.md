@@ -1,6 +1,6 @@
 # Sonidos realistas de Landaw
 
-Paquetes de sonidos que la app Landaw descarga aparte. Están en la sección [Releases](https://github.com/landacode/landaw-sounds/releases).
+Paquetes de sonidos que la app Landaw descarga aparte. Están en la sección [Releases](https://github.com/landaw-app/landaw-sounds/releases).
 
 Cada paquete contiene grabaciones de otras personas, **modificadas**: se eligieron algunas notas y fuerzas, se recortaron, se mezclaron los micrófonos de la batería, se ajustaron el volumen y los bucles, y se comprimieron en Ogg Vorbis. Quienes las grabaron no avalan esta versión ni Landaw.
 
